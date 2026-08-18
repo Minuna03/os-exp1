@@ -1,0 +1,14 @@
+# Commands used to install & verify Windows OS installation
+# 1. Display Windows version
+winver
+# 2. Display system information
+systeminfo
+# 3. Display computer name
+hostname
+# 4. Display disk information
+diskpart
+list disk
+# 5. Check Windows activation status
+slmgr /xpr
+# 6. Display IP configuration
+ipconfig
